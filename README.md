@@ -67,8 +67,7 @@ npx expo start
 ```
 
 ### 5. Visualizar o App
-* Abra o aplicativo **Expo Go** no seu celular e escaneie o **QR Code** exibido no terminal.
-* Ou pressione `a` no terminal para abrir no emulador Android, ou `i` para o emulador iOS.
+Abra o aplicativo **Expo Go** no seu celular e escaneie o **QR Code** exibido no terminal.
 
 ---
 
