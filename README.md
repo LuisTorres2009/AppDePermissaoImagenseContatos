@@ -1,4 +1,4 @@
-# 📱 App_Agenda_e_Perfil_RN
+# 📱 App Utilizando Permissão do Usuário
 
 Este projeto foi desenvolvido com o objetivo de oferecer uma solução prática para gerenciamento de perfil e consulta de contatos do dispositivo, combinando acesso à galeria de imagens e integração com a agenda telefônica local do smartphone.
 
@@ -17,18 +17,6 @@ Este projeto foi desenvolvido com o objetivo de oferecer uma solução prática 
 * **Filtro de Duplicados:** Algoritmo inteligente que remove números de telefone idênticos repetidos no mesmo registro.
 * **Avatares Personalizados:** Gerador de avatares circulares com a inicial do nome de cada contato.
 * **Atualização em Tempo Real:** Botão para recarregar a lista de contatos instantaneamente.
-
----
-
-## 👥 Equipe e Responsabilidades
-
-A divisão de tarefas para o desenvolvimento deste projeto foi organizada da seguinte forma:
-
-* 🎨 **Design de Interface & UI/UX**
-  └─ [Seu Nome]
-
-* 💻 **Desenvolvimento Mobile (React Native)**
-  └─ [Seu Nome]
 
 ---
 
@@ -58,12 +46,12 @@ Siga os passos abaixo para configurar o ambiente local:
 ### 1. Clonar o Repositório
 Abra o terminal e digite:
 ```bash
-git clone https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO.git
+git clone https://github.com/LuisTorres2009/AppDePermissaoImagenseContatos
 ```
 
 ### 2. Entrar na Pasta do Projeto
 ```bash
-cd NOME_DO_REPOSITORIO
+cd AppDePermissaoImagenseContatos
 ```
 
 ### 3. Instalar as Dependências
@@ -84,5 +72,5 @@ npx expo start
 
 ---
 
-✨ Desenvolvido durante a aula de programação em React Native!
-```
+✨ Desenvolvido por Luis Ricardo
+
